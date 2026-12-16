@@ -10,6 +10,8 @@ Para atualizar horario/telefone/convenio/etc: editar conteudo.json e rodar:
 import json, os, re, glob, datetime
 
 BASE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(BASE, "public")
+os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(BASE, "conteudo.json"), encoding="utf-8") as f:
     D = json.load(f)
 
@@ -515,12 +517,12 @@ def gerar_home():
         "", corpo, ativo="home", idioma="pt", caminho="", alt_caminho="es/index.html",
         jsonld=jsonld, alt_href_nav="es/index.html",
     )
-    with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
         f.write(html)
 
 
 def gerar_unidades():
-    out_dir = os.path.join(BASE, "unidades")
+    out_dir = os.path.join(OUT, "unidades")
     os.makedirs(out_dir, exist_ok=True)
 
     grupos = agrupar_por_cidade()
@@ -616,7 +618,7 @@ def gerar_unidades():
 
 
 def gerar_servicos():
-    out_dir = os.path.join(BASE, "servicos")
+    out_dir = os.path.join(OUT, "servicos")
     os.makedirs(out_dir, exist_ok=True)
 
     cards = "".join(
@@ -667,7 +669,7 @@ def gerar_servicos():
 
 
 def gerar_equipe():
-    out_dir = os.path.join(BASE, "equipe")
+    out_dir = os.path.join(OUT, "equipe")
     os.makedirs(out_dir, exist_ok=True)
 
     cards = "".join(
@@ -743,7 +745,7 @@ def gerar_equipe():
 # ============================================================
 
 def gerar_es_home():
-    out_dir = os.path.join(BASE, "es")
+    out_dir = os.path.join(OUT, "es")
     os.makedirs(out_dir, exist_ok=True)
 
     servicos_html = "".join(
@@ -835,7 +837,7 @@ def gerar_es_home():
 
 
 def gerar_es_unidades():
-    out_dir = os.path.join(BASE, "es", "unidades")
+    out_dir = os.path.join(OUT, "es", "unidades")
     os.makedirs(out_dir, exist_ok=True)
 
     unidades_fronteira = [u for u in D["unidades"] if u["fronteira"]]
@@ -926,7 +928,7 @@ def gerar_es_unidades():
 
 
 def gerar_es_servicos():
-    out_dir = os.path.join(BASE, "es", "servicos")
+    out_dir = os.path.join(OUT, "es", "servicos")
     os.makedirs(out_dir, exist_ok=True)
 
     cards = "".join(
@@ -979,10 +981,10 @@ def gerar_es_servicos():
 # ============================================================
 
 def gerar_sitemap_e_robots():
-    htmls = sorted(glob.glob(os.path.join(BASE, "**", "*.html"), recursive=True))
+    htmls = sorted(glob.glob(os.path.join(OUT, "**", "*.html"), recursive=True))
     entradas = []
     for caminho_abs in htmls:
-        rel = os.path.relpath(caminho_abs, BASE).replace(os.sep, "/")
+        rel = os.path.relpath(caminho_abs, OUT).replace(os.sep, "/")
         if rel == "index.html":
             prioridade, freq = "1.0", "weekly"
         elif rel.endswith("/index.html") and rel.count("/") == 1:
@@ -998,11 +1000,11 @@ def gerar_sitemap_e_robots():
         for loc, pri, freq in entradas
     )
     sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urlset}\n</urlset>\n'
-    with open(os.path.join(BASE, "sitemap.xml"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(sitemap)
 
     robots = f"User-agent: *\nAllow: /\n\nSitemap: {DOMINIO}sitemap.xml\n"
-    with open(os.path.join(BASE, "robots.txt"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(robots)
 
     return len(entradas)

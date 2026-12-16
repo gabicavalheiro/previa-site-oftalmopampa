@@ -3,24 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oftalmopampa — Oftalmologia no RS | Consultas, exames e cirurgias</title>
-<meta name="description" content="Oftalmologia no interior do Rio Grande do Sul há mais de 40 anos. Consultas, exames e cirurgias em Pelotas, Bagé, Alegrete, Uruguaiana, Rio Grande, Camaquã, Lajeado e Dom Pedrito.">
+<title>Oftalmopampa | Oftalmologia no RS — Consultas e exames</title>
+<meta name="description" content="Oftalmologia há mais de 40 anos no interior do RS: consultas, exames e cirurgias em 11 unidades, de Pelotas à fronteira com o Uruguai.">
 <link rel="canonical" href="https://oftalmopampa.com.br/">
 <link rel="alternate" hreflang="pt-BR" href="https://oftalmopampa.com.br/">
 <link rel="alternate" hreflang="es" href="https://oftalmopampa.com.br/es/index.html">
 <link rel="alternate" hreflang="es-UY" href="https://oftalmopampa.com.br/es/index.html">
 <link rel="alternate" hreflang="x-default" href="https://oftalmopampa.com.br/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Oftalmopampa — Oftalmologia no RS | Consultas, exames e cirurgias">
-<meta property="og:description" content="Oftalmologia no interior do Rio Grande do Sul há mais de 40 anos. Consultas, exames e cirurgias em Pelotas, Bagé, Alegrete, Uruguaiana, Rio Grande, Camaquã, Lajeado e Dom Pedrito.">
+<meta property="og:title" content="Oftalmopampa | Oftalmologia no RS — Consultas e exames">
+<meta property="og:description" content="Oftalmologia há mais de 40 anos no interior do RS: consultas, exames e cirurgias em 11 unidades, de Pelotas à fronteira com o Uruguai.">
 <meta property="og:url" content="https://oftalmopampa.com.br/">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Oftalmopampa">
 <meta property="og:image" content="https://oftalmopampa.com.br/assets/banner.webp">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="assets/styles.css">
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalOrganization", "name": "Oftalmopampa", "url": "https://oftalmopampa.com.br/", "logo": "https://oftalmopampa.com.br/assets/logo.png", "image": "https://oftalmopampa.com.br/assets/banner.webp", "medicalSpecialty": "Ophthalmologic", "sameAs": ["https://www.instagram.com/oftalmopampa/"], "address": {"@type": "PostalAddress", "streetAddress": "Rua Três de Maio, 1002 — Centro, Pelotas/RS, CEP 96010-620", "addressLocality": "Pelotas", "addressRegion": "RS", "addressCountry": "BR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalOrganization", "name": "Oftalmopampa", "url": "https://oftalmopampa.com.br/", "logo": "https://oftalmopampa.com.br/assets/logo.png", "image": "https://oftalmopampa.com.br/assets/banner.webp", "medicalSpecialty": "https://schema.org/Ophthalmic", "sameAs": ["https://www.instagram.com/oftalmopampa/"], "address": {"@type": "PostalAddress", "streetAddress": "Rua Três de Maio, 1002 — Centro, Pelotas/RS, CEP 96010-620", "addressLocality": "Pelotas", "addressRegion": "RS", "addressCountry": "BR"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://oftalmopampa.com.br/"}]}</script>
 </head>
 <body>
@@ -36,6 +38,7 @@
     <a class="btn btn-whats" href="unidades/index.html">Agendar pelo WhatsApp</a>
   </div>
 </header>
+<main>
 
 <div class="hero">
   <div class="wrap hero-grade">
@@ -127,6 +130,8 @@
   const slides = Array.from(pista.children);
   slides.forEach((_, i) => {
     const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Ir para o slide ' + (i+1));
     if(i===0) b.className='ativo';
     b.addEventListener('click', () => pista.scrollTo({left: slides[i].offsetLeft - 24, behavior:'smooth'}));
     pontosWrap.appendChild(b);
@@ -151,6 +156,7 @@ document.querySelectorAll('.unid[data-href]').forEach(function(card){
 });
 </script>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="rodape-grade">

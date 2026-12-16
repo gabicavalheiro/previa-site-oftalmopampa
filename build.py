@@ -94,7 +94,7 @@ def organizacao_jsonld(idioma="pt"):
         "url": DOMINIO + ("es/" if idioma == "es" else ""),
         "logo": DOMINIO + "assets/logo.png",
         "image": DOMINIO + "assets/banner.webp",
-        "medicalSpecialty": "Ophthalmologic",
+        "medicalSpecialty": "https://schema.org/Ophthalmic",
         "sameAs": [f"https://www.instagram.com/{D['site']['instagram'].lstrip('@')}/"],
         "address": {
             "@type": "PostalAddress",
@@ -111,7 +111,7 @@ def local_business_jsonld(u, caminho_canonico, idioma="pt"):
         "@type": "MedicalClinic",
         "name": f"Oftalmopampa — {u['nome']}",
         "url": DOMINIO + caminho_canonico,
-        "medicalSpecialty": "Ophthalmologic",
+        "medicalSpecialty": "https://schema.org/Ophthalmic",
         "areaServed": u["cidade"],
         "parentOrganization": {"@type": "MedicalOrganization", "name": "Oftalmopampa", "url": DOMINIO},
         "address": {
@@ -144,7 +144,7 @@ def physician_jsonld(m, caminho_canonico):
         "name": m["nome"],
         "url": DOMINIO + caminho_canonico,
         "worksFor": {"@type": "MedicalOrganization", "name": "Oftalmopampa", "url": DOMINIO},
-        "medicalSpecialty": "Ophthalmologic",
+        "medicalSpecialty": "https://schema.org/Ophthalmic",
     }
     if m.get("foto"):
         obj["image"] = DOMINIO + m["foto"].replace("../", "")
@@ -265,12 +265,16 @@ def pagina(titulo, descricao, rel, corpo, ativo="", idioma="pt", caminho="", alt
 <meta property="og:site_name" content="Oftalmopampa">
 <meta property="og:image" content="{DOMINIO}assets/banner.webp">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{rel}assets/styles.css">
 {jsonld_html}
 </head>
 <body>
 {{HEADER}}
+<main>
 {corpo}
+</main>
 {{FOOTER}}
 </body>
 </html>'''
@@ -343,6 +347,8 @@ CARROSSEL_SCRIPT = '''<script>
   const slides = Array.from(pista.children);
   slides.forEach((_, i) => {
     const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Ir para o slide ' + (i+1));
     if(i===0) b.className='ativo';
     b.addEventListener('click', () => pista.scrollTo({left: slides[i].offsetLeft - 24, behavior:'smooth'}));
     pontosWrap.appendChild(b);
@@ -512,8 +518,8 @@ def gerar_home():
         breadcrumb_jsonld([("Início", "")]),
     ]
     html = montar_pagina(
-        "Oftalmopampa — Oftalmologia no RS | Consultas, exames e cirurgias",
-        "Oftalmologia no interior do Rio Grande do Sul há mais de 40 anos. Consultas, exames e cirurgias em Pelotas, Bagé, Alegrete, Uruguaiana, Rio Grande, Camaquã, Lajeado e Dom Pedrito.",
+        "Oftalmopampa | Oftalmologia no RS — Consultas e exames",
+        "Oftalmologia há mais de 40 anos no interior do RS: consultas, exames e cirurgias em 11 unidades, de Pelotas à fronteira com o Uruguai.",
         "", corpo, ativo="home", idioma="pt", caminho="", alt_caminho="es/index.html",
         jsonld=jsonld, alt_href_nav="es/index.html",
     )

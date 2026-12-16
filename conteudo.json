@@ -1,0 +1,443 @@
+{
+  "site": {
+    "nome": "Oftalmopampa",
+    "dominio": "oftalmopampa.com.br",
+    "instagram": "@oftalmopampa"
+  },
+  "numeros": [
+    {
+      "valor": "40+",
+      "label": "anos de tradição"
+    },
+    {
+      "valor": "11",
+      "label": "unidades no RS"
+    },
+    {
+      "valor": "8",
+      "label": "cidades atendidas"
+    },
+    {
+      "valor": "2",
+      "label": "países: Brasil e Uruguai"
+    }
+  ],
+  "servicos": [
+    {
+      "slug": "oftalmologia-geral",
+      "titulo": "Oftalmologia geral",
+      "icone": "olho",
+      "resumo": "Consultas completas, grau e prevenção para todas as idades.",
+      "texto": "Estudo e tratamento das doenças e dos erros de refração (grau) do olho, com consultas para todas as idades — da primeira avaliação infantil ao acompanhamento do paciente idoso.",
+      "es": {
+        "titulo": "Oftalmología general",
+        "resumo": "Consultas completas, graduación y prevención para todas las edades.",
+        "texto": "Estudio y tratamiento de las enfermedades y los errores de refracción (graduación) del ojo, con consultas para todas las edades — desde la primera evaluación infantil hasta el seguimiento del paciente mayor."
+      }
+    },
+    {
+      "slug": "exames-e-procedimentos",
+      "titulo": "Exames e procedimentos",
+      "icone": "exame",
+      "resumo": "OCT, mapeamento de retina, retinografia e exames complementares.",
+      "texto": "Exames complementares oftalmológicos, mapeamento de retina, retinografia, angiofluoresceinografia e tomografia de coerência óptica (OCT), para diagnóstico preciso e acompanhamento contínuo.",
+      "es": {
+        "titulo": "Estudios y procedimientos",
+        "resumo": "OCT, mapeo de retina, retinografía y estudios complementarios.",
+        "texto": "Estudios complementarios oftalmológicos, mapeo de retina, retinografía, angiofluoresceinografía y tomografía de coherencia óptica (OCT), para un diagnóstico preciso y un seguimiento continuo."
+      }
+    },
+    {
+      "slug": "cirurgia-de-catarata",
+      "titulo": "Cirurgia de catarata",
+      "icone": "catarata",
+      "resumo": "Técnica moderna, com lentes intraoculares e recuperação rápida.",
+      "texto": "Cirurgia de catarata com técnica moderna e lentes intraoculares, restaurando a visão com segurança e recuperação rápida.",
+      "es": {
+        "titulo": "Cirugía de cataratas",
+        "resumo": "Técnica moderna, con lentes intraoculares y recuperación rápida.",
+        "texto": "Cirugía de cataratas con técnica moderna y lentes intraoculares, recuperando la visión con seguridad y una recuperación rápida."
+      }
+    },
+    {
+      "slug": "glaucoma",
+      "titulo": "Glaucoma",
+      "icone": "glaucoma",
+      "resumo": "Diagnóstico precoce e acompanhamento contínuo da pressão ocular.",
+      "texto": "Diagnóstico e acompanhamento do glaucoma, com controle da pressão intraocular para prevenir a perda progressiva da visão.",
+      "es": {
+        "titulo": "Glaucoma",
+        "resumo": "Diagnóstico precoz y seguimiento continuo de la presión ocular.",
+        "texto": "Diagnóstico y seguimiento del glaucoma, con control de la presión intraocular para prevenir la pérdida progresiva de la visión."
+      }
+    },
+    {
+      "slug": "retina",
+      "titulo": "Retina e diabetes ocular",
+      "icone": "retina",
+      "resumo": "Tratamento das alterações oculares causadas pelo diabetes.",
+      "texto": "Diagnóstico e tratamento de doenças da retina, incluindo as alterações oculares provocadas pelo diabetes, como sangramento intraocular e descolamento tracional da retina.",
+      "es": {
+        "titulo": "Retina y diabetes ocular",
+        "resumo": "Tratamiento de las alteraciones oculares causadas por la diabetes.",
+        "texto": "Diagnóstico y tratamiento de enfermedades de la retina, incluyendo las alteraciones oculares provocadas por la diabetes, como hemorragias intraoculares y desprendimiento de retina traccional."
+      }
+    },
+    {
+      "slug": "cirurgia-refrativa",
+      "titulo": "Cirurgia refrativa",
+      "icone": "refrativa",
+      "resumo": "Correção de miopia, hipermetropia e astigmatismo.",
+      "texto": "Cirurgia refrativa para correção de miopia, hipermetropia e astigmatismo, reduzindo ou eliminando a dependência de óculos.",
+      "es": {
+        "titulo": "Cirugía refractiva",
+        "resumo": "Corrección de miopía, hipermetropía y astigmatismo.",
+        "texto": "Cirugía refractiva para la corrección de miopía, hipermetropía y astigmatismo, reduciendo o eliminando la dependencia de anteojos."
+      }
+    }
+  ],
+  "unidades": [
+    {
+      "slug": "pelotas-particular",
+      "nome": "Pelotas — Instituto de Olhos (Particular)",
+      "cidade": "Pelotas",
+      "matriz": true,
+      "fronteira": false,
+      "endereco": "Rua Três de Maio, 1002 — Centro, Pelotas/RS, CEP 96010-620",
+      "horario": "Seg a sex, 7h30 às 18h",
+      "telefone": "(53) 3199-0357",
+      "whatsapp": "A confirmar",
+      "convenios": "A confirmar",
+      "pendencias": [
+        "Horário diverge do publicado no site atual (8h30-12h/13h30-18h) — confirmar qual vale",
+        "Outro telefone em cadastro: (53) 3226-0356 — confirmar qual é o atual",
+        "WhatsApp oficial",
+        "Lista de convênios"
+      ],
+      "rotulo": "Particular"
+    },
+    {
+      "slug": "pelotas-sus",
+      "nome": "Pelotas — Unidade SUS",
+      "cidade": "Pelotas",
+      "matriz": false,
+      "fronteira": false,
+      "endereco": "Rua Gomes Carneiro, 2065 — Centro, Pelotas/RS, CEP 96010-610 (confirmar)",
+      "horario": "A confirmar",
+      "telefone": "(53) 3226-0356 (confirmar)",
+      "whatsapp": "A confirmar",
+      "convenios": "SUS (confirmar)",
+      "pendencias": [
+        "Endereço e telefone vêm de cadastro público, não de fonte oficial da clínica",
+        "Horário e WhatsApp",
+        "Se há página pública própria para esta unidade"
+      ],
+      "rotulo": "SUS"
+    },
+    {
+      "slug": "bage-1",
+      "nome": "Bagé — Unidade 1",
+      "cidade": "Bagé",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Bento Gonçalves, 144 D — Centro, Bagé/RS, CEP 96400-200 (confirmar)",
+      "horario": "Seg a sex, 8h às 12h / 13h30 às 18h30",
+      "telefone": "(53) 3247-4426",
+      "whatsapp": "(53) 99977-6064 (confirmar)",
+      "convenios": "Particular e planos de saúde — lista a confirmar",
+      "pendencias": [
+        "Como diferenciar publicamente de Bagé 2 e Bagé 3 - Matriz (endereços se sobrepõem)",
+        "Lista de convênios"
+      ],
+      "rotulo": "Unidade 1",
+      "es": {
+        "horario": "Lun a vie, 8h a 12h / 13h30 a 18h30",
+        "convenios": "Particular y obras sociales — lista a confirmar"
+      }
+    },
+    {
+      "slug": "bage-2",
+      "nome": "Bagé — Unidade 2",
+      "cidade": "Bagé",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Bento Gonçalves, 144 — Centro, Bagé/RS, CEP 96400-200 (confirmar)",
+      "horario": "A confirmar",
+      "telefone": "(53) 3232-6476 (confirmar)",
+      "whatsapp": "A confirmar",
+      "convenios": "A confirmar",
+      "pendencias": [
+        "Como diferenciar publicamente de Bagé 1 e Bagé 3 - Matriz",
+        "Horário, WhatsApp e convênios"
+      ],
+      "rotulo": "Unidade 2",
+      "es": {
+        "horario": "A confirmar",
+        "convenios": "A confirmar"
+      }
+    },
+    {
+      "slug": "bage-3-matriz",
+      "nome": "Bagé — Matriz (Clínica Visar)",
+      "cidade": "Bagé",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Flores da Cunha, 199 — Centro, Bagé/RS, CEP 96400-350 (confirmar; CNES indica nº 169)",
+      "horario": "A confirmar",
+      "telefone": "(53) 3247-4426 (confirmar)",
+      "whatsapp": "A confirmar",
+      "convenios": "A confirmar",
+      "pendencias": [
+        "Número do endereço divergente (169 x 199)",
+        "Como diferenciar publicamente de Bagé 1 e Bagé 2",
+        "Horário, WhatsApp e convênios"
+      ],
+      "rotulo": "Matriz (Clínica Visar)",
+      "es": {
+        "horario": "A confirmar",
+        "convenios": "A confirmar"
+      }
+    },
+    {
+      "slug": "alegrete",
+      "nome": "Alegrete",
+      "cidade": "Alegrete",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Barão do Cerro Largo, 1161, Sala 7 — Centro, Alegrete/RS, CEP 97542-081",
+      "horario": "Seg a sex, 8h às 12h30 / 13h30 às 19h",
+      "telefone": "(55) 3422-2371",
+      "whatsapp": "A confirmar",
+      "convenios": "IPE, Unimed e particular (confirmar lista completa)",
+      "pendencias": [
+        "Complemento do endereço diverge em cadastro (Sala 7 x Sala 01 A)",
+        "WhatsApp oficial"
+      ],
+      "rotulo": "Alegrete",
+      "es": {
+        "horario": "Lun a vie, 8h a 12h30 / 13h30 a 19h",
+        "convenios": "IPE, Unimed y particular (a confirmar lista completa)"
+      }
+    },
+    {
+      "slug": "uruguaiana",
+      "nome": "Uruguaiana",
+      "cidade": "Uruguaiana",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Domingos de Almeida, 2944 — Uruguaiana/RS, CEP 97502-768",
+      "horario": "Seg, 8h às 12h / 13h30 às 19h · Ter a sex, 8h30 às 12h30 / 13h30 às 19h",
+      "telefone": "(55) 3402-6016",
+      "whatsapp": "(55) 99711-7584 (confirmar se ainda é o número atual)",
+      "convenios": "A confirmar",
+      "pendencias": [
+        "Confirmar se o WhatsApp de 2024 ainda é o atual",
+        "Lista de convênios",
+        "Não confundir com outra clínica de nome parecido na cidade"
+      ],
+      "rotulo": "Uruguaiana",
+      "es": {
+        "horario": "Lun, 8h a 12h / 13h30 a 19h · Mar a vie, 8h30 a 12h30 / 13h30 a 19h",
+        "convenios": "A confirmar"
+      }
+    },
+    {
+      "slug": "rio-grande",
+      "nome": "Rio Grande",
+      "cidade": "Rio Grande",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Av. Pres. Vargas, 350, Edif 1 — Junção, Rio Grande/RS, CEP 96202-336",
+      "horario": "Seg a sex, 8h às 18h",
+      "telefone": "(53) 3192-0579",
+      "whatsapp": "A confirmar",
+      "convenios": "A confirmar",
+      "pendencias": [
+        "Confirmar se é o mesmo ponto citado pela Santa Casa do Rio Grande (nº 334) ou outro endereço",
+        "WhatsApp e convênios"
+      ],
+      "rotulo": "Rio Grande",
+      "es": {
+        "horario": "Lun a vie, 8h a 18h",
+        "convenios": "A confirmar"
+      }
+    },
+    {
+      "slug": "camaqua",
+      "nome": "Camaquã",
+      "cidade": "Camaquã",
+      "matriz": false,
+      "fronteira": false,
+      "endereco": "Rua Cristóvão Gomes de Andrade, 665 — Centro, Camaquã/RS (dentro do Hospital Nossa Senhora Aparecida — confirmar)",
+      "horario": "A confirmar",
+      "telefone": "A confirmar",
+      "whatsapp": "A confirmar",
+      "convenios": "SUS (confirmar)",
+      "pendencias": [
+        "Telefone público encontrado é do hospital, não da unidade — não usar sem confirmação",
+        "Horário e WhatsApp próprios"
+      ],
+      "rotulo": "Camaquã"
+    },
+    {
+      "slug": "lajeado",
+      "nome": "Lajeado",
+      "cidade": "Lajeado",
+      "matriz": false,
+      "fronteira": false,
+      "endereco": "Av. Benjamin Constant, 1010, Sala 606 — Centro, Lajeado/RS, CEP 95900-106 (confirmar; há endereço divergente)",
+      "horario": "A confirmar",
+      "telefone": "(51) 3714-4665 (confirmar)",
+      "whatsapp": "A confirmar",
+      "convenios": "Unimed VTRP (confirmar demais convênios)",
+      "pendencias": [
+        "Endereço diverge entre cadastro de CNPJ e lista da Unimed VTRP (Rua Fialho de Vargas, 190)",
+        "Horário e WhatsApp"
+      ],
+      "rotulo": "Lajeado"
+    },
+    {
+      "slug": "dom-pedrito",
+      "nome": "Dom Pedrito",
+      "cidade": "Dom Pedrito",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Andrade Neves, 1158 — Centro, Dom Pedrito/RS, CEP 96450-000",
+      "horario": "Seg a sex, 8h às 12h / 14h às 18h",
+      "telefone": "(53) 3243-7696",
+      "whatsapp": "A confirmar",
+      "convenios": "A confirmar",
+      "pendencias": [
+        "WhatsApp oficial",
+        "Lista de convênios"
+      ],
+      "rotulo": "Dom Pedrito",
+      "es": {
+        "horario": "Lun a vie, 8h a 12h / 14h a 18h",
+        "convenios": "A confirmar"
+      }
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Dr. Alexandre Ost Van Gysel",
+      "crm": "CRM/RS 32594",
+      "slug": "alexandre-ost-van-gysel",
+      "foto": "",
+      "especialidade": "Oftalmologista — especialidade a confirmar",
+      "unidades": [],
+      "pendencias": [
+        "Foto do médico",
+        "Especialidade específica",
+        "Unidade(s) de atendimento"
+      ]
+    },
+    {
+      "nome": "Dr. Claudio Munhoz Teixeira",
+      "crm": "A confirmar",
+      "slug": "claudio-munhoz-teixeira",
+      "foto": "",
+      "especialidade": "Oftalmologista — especialidade a confirmar",
+      "unidades": [],
+      "pendencias": [
+        "Foto do médico",
+        "Especialidade específica",
+        "Unidade(s) de atendimento",
+        "CRM"
+      ]
+    },
+    {
+      "nome": "Dr. Daniel Nader Adam",
+      "crm": "A confirmar",
+      "slug": "daniel-nader-adam",
+      "foto": "",
+      "especialidade": "Oftalmologista — especialidade a confirmar",
+      "unidades": [],
+      "pendencias": [
+        "Foto do médico",
+        "Especialidade específica",
+        "Unidade(s) de atendimento",
+        "CRM"
+      ]
+    },
+    {
+      "nome": "Dr. Guilherme Moreira Kappel",
+      "crm": "A confirmar",
+      "slug": "guilherme-moreira-kappel",
+      "foto": "",
+      "especialidade": "Oftalmologista — especialidade a confirmar",
+      "unidades": [],
+      "pendencias": [
+        "Foto do médico",
+        "Especialidade específica",
+        "Unidade(s) de atendimento",
+        "CRM"
+      ]
+    },
+    {
+      "nome": "Dr. Ricardo Niemec Teixeira",
+      "crm": "CRM/RS 28656",
+      "slug": "ricardo-niemec-teixeira",
+      "foto": "",
+      "especialidade": "Oftalmologista — especialidade a confirmar",
+      "unidades": [],
+      "pendencias": [
+        "Foto do médico",
+        "Especialidade específica",
+        "Unidade(s) de atendimento"
+      ]
+    },
+    {
+      "nome": "Dra. Roberta Barreto Fico",
+      "crm": "CRM/RS 32745",
+      "slug": "roberta-barreto-fico",
+      "foto": "",
+      "especialidade": "Oftalmologista — especialidade a confirmar",
+      "unidades": [],
+      "pendencias": [
+        "Foto do médico",
+        "Especialidade específica",
+        "Unidade(s) de atendimento"
+      ]
+    }
+  ],
+  "diferenciais": [
+    {
+      "tipo": "texto",
+      "titulo": "Mais de 40 anos de tradição",
+      "texto": "Cuidando da visão do interior do Rio Grande do Sul com excelência em diagnóstico e tratamento oftalmológico."
+    },
+    {
+      "tipo": "foto",
+      "imagem": "assets/pelotas_clinica.jpg",
+      "titulo": "Estrutura própria",
+      "texto": "Unidades equipadas para consultas, exames e cirurgias, com tecnologia de diagnóstico por imagem."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Diagnóstico por imagem avançado",
+      "texto": "OCT, mapeamento de retina, retinografia e angiofluoresceinografia para diagnóstico preciso."
+    },
+    {
+      "tipo": "foto",
+      "imagem": "assets/pelotas02.jpg",
+      "titulo": "Instituto de Olhos — Pelotas",
+      "texto": "A unidade matriz do grupo, referência para as demais cidades atendidas."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Equipe médica especializada",
+      "texto": "Corpo clínico com formação nas principais instituições do país, para todas as idades."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Atendimento também em español",
+      "texto": "Pacientes do Uruguai e da fronteira atendidos com informação e WhatsApp em espanhol."
+    },
+    {
+      "tipo": "pendencia",
+      "titulo": "Prêmios, marcos e números do grupo",
+      "texto": "Espaço reservado para conquistas específicas (prêmios, cirurgias realizadas, equipamentos, datas marcantes) — aguardando material da clínica para não publicar nada sem confirmação."
+    }
+  ]
+}

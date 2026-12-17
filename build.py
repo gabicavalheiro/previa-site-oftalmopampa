@@ -723,12 +723,14 @@ def gerar_especialidades():
     out_dir = os.path.join(OUT, "especialidades")
     os.makedirs(out_dir, exist_ok=True)
 
-    colunas = "".join(
-        f'''<div class="especialidade-col" id="{slugify_simples(cat["titulo"])}">
+    icones_por_categoria = ["olho", "exame", "catarata"]
+    cards = "".join(
+        f'''<div class="card card-especialidade" id="{slugify_simples(cat["titulo"])}">
+      <div class="ico">{ICONES[icones_por_categoria[i % len(icones_por_categoria)]]}</div>
       <h3>{cat["titulo"]}</h3>
       <ul>{"".join(f"<li>{item}</li>" for item in cat["itens"])}</ul>
     </div>'''
-        for cat in D["especialidades"]
+        for i, cat in enumerate(D["especialidades"])
     )
     corpo = f'''
 <div class="topo-pagina"><div class="wrap">
@@ -737,7 +739,7 @@ def gerar_especialidades():
   <p>Tudo o que tratamos, examinamos e operamos — organizado por área, para você encontrar rápido o que precisa.</p>
 </div></div>
 <section><div class="wrap">
-  <div class="especialidades-grade">{colunas}</div>
+  <div class="grade grade-especialidades">{cards}</div>
   <p class="sub" style="margin-top:40px">Não sabe por onde começar? <a href="../unidades/index.html" style="color:var(--azul);font-weight:700">Encontre a unidade mais perto de você</a> e agende uma consulta.</p>
 </div></section>
 '''

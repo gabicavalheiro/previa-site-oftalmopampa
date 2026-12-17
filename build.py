@@ -29,7 +29,7 @@ ICONES = {
 
 UI = {
     "pt": {
-        "servicos": "Serviços", "unidades": "Unidades", "equipe": "Equipe médica",
+        "servicos": "Serviços", "unidades": "Unidades", "equipe": "Equipe médica", "especialidades": "Especialidades",
         "agendar_whats": "Agendar pelo WhatsApp", "encontre_unidade": "Encontre sua unidade",
         "footer_desc": "Oftalmologia no interior do Rio Grande do Sul há mais de 40 anos — consultas, exames e cirurgias em 11 unidades.",
         "footer_matriz": "Matriz — Pelotas/RS",
@@ -168,6 +168,7 @@ def header(rel, ativo="", idioma="pt", alt_href=None):
   <div class="nav">
     <a href="{rel}index.html"><img src="{rel}assets/logo.png" alt="Oftalmopampa"></a>
     <nav>
+      {'<a href="' + rel + 'especialidades/index.html"' + cls("especialidades") + '>' + u.get("especialidades","Especialidades") + '</a>' if idioma == "pt" else ""}
       <a href="{rel}servicos/index.html"{cls("servicos")}>{u["servicos"]}</a>
       <a href="{rel}unidades/index.html"{cls("unidades")}>{u["unidades"]}</a>
       <a href="{rel}equipe/index.html"{cls("equipe")}>{u["equipe"]}</a>
@@ -255,6 +256,10 @@ def pagina(titulo, descricao, rel, corpo, ativo="", idioma="pt", caminho="", alt
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{titulo}</title>
 <meta name="description" content="{descricao}">
+<link rel="icon" type="image/x-icon" href="{rel}assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="{rel}assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="{rel}assets/favicon-16.png">
+<link rel="apple-touch-icon" href="{rel}assets/apple-touch-icon.png">
 <link rel="canonical" href="{canonical}">
 {hreflang_tags}
 <meta property="og:type" content="website">
@@ -674,6 +679,39 @@ def gerar_servicos():
             f.write(html)
 
 
+def gerar_especialidades():
+    out_dir = os.path.join(OUT, "especialidades")
+    os.makedirs(out_dir, exist_ok=True)
+
+    colunas = "".join(
+        f'''<div class="especialidade-col">
+      <h3>{cat["titulo"]}</h3>
+      <ul>{"".join(f"<li>{item}</li>" for item in cat["itens"])}</ul>
+    </div>'''
+        for cat in D["especialidades"]
+    )
+    corpo = f'''
+<div class="topo-pagina"><div class="wrap">
+  <div class="breadcrumb"><a href="../index.html">Início</a> / Especialidades</div>
+  <h1>Especialidades e procedimentos</h1>
+  <p>Tudo o que tratamos, examinamos e operamos — organizado por área, para você encontrar rápido o que precisa.</p>
+</div></div>
+<section><div class="wrap">
+  <div class="especialidades-grade">{colunas}</div>
+  <p class="sub" style="margin-top:40px">Não sabe por onde começar? <a href="../unidades/index.html" style="color:var(--azul);font-weight:700">Encontre a unidade mais perto de você</a> e agende uma consulta.</p>
+</div></section>
+'''
+    jsonld = [breadcrumb_jsonld([("Início", ""), ("Especialidades", "especialidades/index.html")])]
+    html = montar_pagina(
+        "Especialidades e procedimentos — Oftalmopampa",
+        "Tratamentos, exames e cirurgias oftalmológicas oferecidos pela Oftalmopampa nas 11 unidades no interior do RS.",
+        "../", corpo, ativo="especialidades", idioma="pt", caminho="especialidades/index.html",
+        alt_caminho=None, jsonld=jsonld, alt_href_nav=None,
+    )
+    with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(html)
+
+
 def gerar_equipe():
     out_dir = os.path.join(OUT, "equipe")
     os.makedirs(out_dir, exist_ok=True)
@@ -1021,6 +1059,7 @@ if __name__ == "__main__":
     gerar_unidades()
     gerar_servicos()
     gerar_equipe()
+    gerar_especialidades()
     gerar_es_home()
     gerar_es_unidades()
     gerar_es_servicos()

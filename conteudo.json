@@ -144,15 +144,14 @@
       "horario": "Seg a sex, 8h às 12h / 13h30 às 18h30",
       "telefone": "(53) 3247-4426",
       "whatsapp": "(53) 99977-6064 (confirmar)",
-      "convenios": "Particular e planos de saúde — lista a confirmar",
+      "convenios": "Unimed, Ipê Saúde, Fusex e Cassi",
       "pendencias": [
-        "Como diferenciar publicamente de Bagé 2 e Bagé 3 - Matriz (endereços se sobrepõem)",
-        "Lista de convênios"
+        "Como diferenciar publicamente de Bagé 2 e Bagé 3 - Matriz (endereços se sobrepõem)"
       ],
       "rotulo": "Unidade 1",
       "es": {
         "horario": "Lun a vie, 8h a 12h / 13h30 a 18h30",
-        "convenios": "Particular y obras sociales — lista a confirmar"
+        "convenios": "Unimed, Ipê Saúde, Fusex y Cassi"
       }
     },
     {
@@ -165,15 +164,14 @@
       "horario": "A confirmar",
       "telefone": "(53) 3232-6476 (confirmar)",
       "whatsapp": "A confirmar",
-      "convenios": "A confirmar",
+      "convenios": "Unimed, Ipê Saúde, Fusex e Cassi",
       "pendencias": [
-        "Como diferenciar publicamente de Bagé 1 e Bagé 3 - Matriz",
-        "Horário, WhatsApp e convênios"
+        "Como diferenciar publicamente de Bagé 1 e Bagé 3 - Matriz"
       ],
       "rotulo": "Unidade 2",
       "es": {
         "horario": "A confirmar",
-        "convenios": "A confirmar"
+        "convenios": "Unimed, Ipê Saúde, Fusex y Cassi"
       }
     },
     {
@@ -186,16 +184,15 @@
       "horario": "A confirmar",
       "telefone": "(53) 3247-4426 (confirmar)",
       "whatsapp": "A confirmar",
-      "convenios": "A confirmar",
+      "convenios": "Unimed, Ipê Saúde, Fusex e Cassi",
       "pendencias": [
         "Número do endereço divergente (169 x 199)",
-        "Como diferenciar publicamente de Bagé 1 e Bagé 2",
-        "Horário, WhatsApp e convênios"
+        "Como diferenciar publicamente de Bagé 1 e Bagé 2"
       ],
       "rotulo": "Matriz (Clínica Visar)",
       "es": {
         "horario": "A confirmar",
-        "convenios": "A confirmar"
+        "convenios": "Unimed, Ipê Saúde, Fusex y Cassi"
       }
     },
     {
@@ -208,7 +205,7 @@
       "horario": "Seg a sex, 8h às 12h30 / 13h30 às 19h",
       "telefone": "(55) 3422-2371",
       "whatsapp": "A confirmar",
-      "convenios": "IPE, Unimed e particular (confirmar lista completa)",
+      "convenios": "CariSaúde, Cauzzo Mais, Elite Med, Fusex, Ipê Saúde, Unimed, VidaCard e Angelus",
       "pendencias": [
         "Complemento do endereço diverge em cadastro (Sala 7 x Sala 01 A)",
         "WhatsApp oficial"
@@ -216,7 +213,7 @@
       "rotulo": "Alegrete",
       "es": {
         "horario": "Lun a vie, 8h a 12h30 / 13h30 a 19h",
-        "convenios": "IPE, Unimed y particular (a confirmar lista completa)"
+        "convenios": "CariSaúde, Cauzzo Mais, Elite Med, Fusex, Ipê Saúde, Unimed, VidaCard y Angelus"
       }
     },
     {
@@ -229,16 +226,15 @@
       "horario": "Seg, 8h às 12h / 13h30 às 19h · Ter a sex, 8h30 às 12h30 / 13h30 às 19h",
       "telefone": "(55) 3402-6016",
       "whatsapp": "(55) 99711-7584 (confirmar se ainda é o número atual)",
-      "convenios": "A confirmar",
+      "convenios": "Ipê Saúde, Fusex, Unimed, Angelus, VidaCard e Saúde Essencial",
       "pendencias": [
         "Confirmar se o WhatsApp de 2024 ainda é o atual",
-        "Lista de convênios",
         "Não confundir com outra clínica de nome parecido na cidade"
       ],
       "rotulo": "Uruguaiana",
       "es": {
         "horario": "Lun, 8h a 12h / 13h30 a 19h · Mar a vie, 8h30 a 12h30 / 13h30 a 19h",
-        "convenios": "A confirmar"
+        "convenios": "Ipê Saúde, Fusex, Unimed, Angelus, VidaCard y Saúde Essencial"
       }
     },
     {
@@ -251,15 +247,14 @@
       "horario": "Seg a sex, 8h às 18h",
       "telefone": "(53) 3192-0579",
       "whatsapp": "A confirmar",
-      "convenios": "A confirmar",
+      "convenios": "Sameisa, Saúde PAS, SEU e Unimed",
       "pendencias": [
-        "Confirmar se é o mesmo ponto citado pela Santa Casa do Rio Grande (nº 334) ou outro endereço",
-        "WhatsApp e convênios"
+        "Confirmar se é o mesmo ponto citado pela Santa Casa do Rio Grande (nº 334) ou outro endereço"
       ],
       "rotulo": "Rio Grande",
       "es": {
         "horario": "Lun a vie, 8h a 18h",
-        "convenios": "A confirmar"
+        "convenios": "Sameisa, Saúde PAS, SEU y Unimed"
       }
     },
     {
@@ -306,15 +301,14 @@
       "horario": "Seg a sex, 8h às 12h / 14h às 18h",
       "telefone": "(53) 3243-7696",
       "whatsapp": "A confirmar",
-      "convenios": "A confirmar",
+      "convenios": "Sem convênios cadastrados — atendimento particular (favor entrar em contato)",
       "pendencias": [
-        "WhatsApp oficial",
-        "Lista de convênios"
+        "WhatsApp oficial"
       ],
       "rotulo": "Dom Pedrito",
       "es": {
         "horario": "Lun a vie, 8h a 12h / 14h a 18h",
-        "convenios": "A confirmar"
+        "convenios": "Sin convenios registrados — atención particular (favor contactar)"
       }
     }
   ],
@@ -438,6 +432,67 @@
       "tipo": "pendencia",
       "titulo": "Prêmios, marcos e números do grupo",
       "texto": "Espaço reservado para conquistas específicas (prêmios, cirurgias realizadas, equipamentos, datas marcantes) — aguardando material da clínica para não publicar nada sem confirmação."
+    }
+  ],
+  "especialidades": [
+    {
+      "titulo": "Oftalmologia Geral",
+      "itens": [
+        "Tratamento de Alergia Ocular",
+        "Tratamento de Blefarite",
+        "Tratamento de Ceratite",
+        "Tratamento de Ceratocone",
+        "Tratamento de Conjuntivite",
+        "Tratamento de Derrame Ocular",
+        "Tratamento de Estrabismo",
+        "Tratamento de Terçol",
+        "Tratamento de Traumas Oculares"
+      ]
+    },
+    {
+      "titulo": "Exames e Procedimentos",
+      "itens": [
+        "Adaptação de Lentes de Contato (Gelatinosa, Rígida)",
+        "Aplicação de Botox",
+        "Angiografia Fluoresceínica",
+        "Biometria Óptica",
+        "Campimetria Computadorizada",
+        "Capsulotomia YAG Laser",
+        "Ceratometria",
+        "Gonioscopia",
+        "Iridotomia por YAG Laser",
+        "Mapeamento de Retina",
+        "Microscopia Especular de Córnea",
+        "Paquimetria Corneana",
+        "Retinografia Digital",
+        "Retirada de Corpo Estranho",
+        "Teste do Olhinho",
+        "Teste de Visão de Cores",
+        "Tomografia Corneana (Pentacam)",
+        "Tomografia de Coerência Óptica (OCT)",
+        "Tonometria",
+        "Topografia Corneana",
+        "Ultrassonografia Ocular",
+        "Exame de Daltonismo",
+        "Exame de Heterocromia",
+        "Exame de Refração Ocular",
+        "Exame de Visão Dupla",
+        "Exame de Visão Monocular"
+      ]
+    },
+    {
+      "titulo": "Cirurgias",
+      "itens": [
+        "Plástica Ocular e Estética",
+        "Cirurgia a Laser para Miopia / Hipermetropia / Astigmatismo",
+        "Cirurgia de Catarata",
+        "Cirurgia de Glaucoma",
+        "Cirurgia de Pterígio",
+        "Injeção Intravítrea de Medicação Antiangiogênica",
+        "Cirurgia de Degeneração Macular relacionada à Idade",
+        "Cirurgia de Implante de Anel de Ferrara",
+        "Cirurgia Refrativa Intraocular"
+      ]
     }
   ]
 }

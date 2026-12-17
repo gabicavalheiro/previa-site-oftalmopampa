@@ -727,7 +727,7 @@ def gerar_especialidades():
     secoes = "".join(
         f'''<div class="secao-especialidade" id="{slugify_simples(cat["titulo"])}">
       <div class="secao-especialidade-titulo"><div class="ico">{ICONES[icones_por_categoria[i % len(icones_por_categoria)]]}</div><h2>{cat["titulo"]}</h2></div>
-      <div class="itens-especialidade-grade">{"".join(f'<div class="item-especialidade">{item}</div>' for item in cat["itens"])}</div>
+      <div class="itens-especialidade-grade">{"".join(f'<a class="item-especialidade" href="../unidades/index.html">{item}</a>' for item in cat["itens"])}</div>
     </div>'''
         for i, cat in enumerate(D["especialidades"])
     )

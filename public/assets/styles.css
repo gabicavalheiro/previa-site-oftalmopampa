@@ -235,7 +235,8 @@ footer a:hover{color:#fff}
 .secao-especialidade-titulo .ico svg{width:100%;height:100%}
 .secao-especialidade-titulo h2{font-size:21px;color:var(--marinho);font-weight:600}
 .itens-especialidade-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
-.item-especialidade{background:var(--fundo);border:1px solid var(--borda);border-radius:var(--raio);padding:14px 17px;font-size:13.5px;color:var(--marinho);font-weight:500;line-height:1.4}
+.item-especialidade{display:block;background:var(--fundo);border:1px solid var(--borda);border-radius:var(--raio);padding:14px 17px;font-size:13.5px;color:var(--marinho);font-weight:500;line-height:1.4;text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s}
+.item-especialidade:hover{background:#fff;border-color:var(--azul)}
 
 @media (max-width:600px){
   .itens-especialidade-grade{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}

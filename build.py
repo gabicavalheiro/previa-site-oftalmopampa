@@ -430,13 +430,46 @@ document.querySelectorAll('.unid[data-href]').forEach(function(card){
 </script>'''
 
 
+NUMEROS_SCRIPT = '''<script>
+(function(){
+  var els = document.querySelectorAll('.numero b[data-contar]');
+  if(!els.length) return;
+  var reduzMovimento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function anima(el){
+    var alvo = parseInt(el.getAttribute('data-contar'), 10);
+    var sufixo = el.getAttribute('data-sufixo') || '';
+    if(reduzMovimento){ el.textContent = alvo + sufixo; return; }
+    var duracao = 1400;
+    var inicio = performance.now();
+    function passo(agora){
+      var p = Math.min((agora - inicio) / duracao, 1);
+      var valor = Math.round(alvo * (1 - Math.pow(1 - p, 3)));
+      el.textContent = valor + sufixo;
+      if(p < 1) requestAnimationFrame(passo);
+    }
+    requestAnimationFrame(passo);
+  }
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && !e.target.dataset.animado){
+        e.target.dataset.animado = '1';
+        anima(e.target);
+      }
+    });
+  }, {threshold: 0.4});
+  els.forEach(function(el){ obs.observe(el); });
+})();
+</script>'''
+
+
 # ============================================================
 #  PT — paginas principais
 # ============================================================
 
 def gerar_home():
     numeros_html = "".join(
-        f'<div class="numero"><b>{n["valor"]}</b><span>{n["label"]}</span></div>' for n in D["numeros"]
+        f'<div class="numero"><b data-contar="{n["contar"]}" data-sufixo="{n["sufixo"]}">0{n["sufixo"]}</b><span>{n["label"]}</span></div>'
+        for n in D["numeros"]
     )
     servicos_html = "".join(
         f'<a class="card" href="servicos/{s["slug"]}.html"><div class="ico">{ICONES[s["icone"]]}</div>'
@@ -566,6 +599,7 @@ def gerar_home():
 </section>
 {CARROSSEL_SCRIPT}
 {CARDS_CLICK_SCRIPT}
+{NUMEROS_SCRIPT}
 '''
     jsonld = [
         organizacao_jsonld("pt"),

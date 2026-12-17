@@ -63,7 +63,7 @@
   </div>
 </div>
 
-<div class="numeros-flutua"><div class="wrap"><div class="numeros"><div class="linha"><div class="numero"><b>40+</b><span>anos de tradição</span></div><div class="numero"><b>11</b><span>unidades no RS</span></div><div class="numero"><b>8</b><span>cidades atendidas</span></div><div class="numero"><b>2</b><span>países: Brasil e Uruguai</span></div></div></div></div></div>
+<div class="numeros-flutua"><div class="wrap"><div class="numeros"><div class="linha"><div class="numero"><b data-contar="40" data-sufixo="+">0+</b><span>anos de tradição</span></div><div class="numero"><b data-contar="11" data-sufixo="">0</b><span>unidades no RS</span></div><div class="numero"><b data-contar="80" data-sufixo=" mil+">0 mil+</b><span>pacientes atendidos</span></div><div class="numero"><b data-contar="2" data-sufixo="">0</b><span>países: Brasil e Uruguai</span></div></div></div></div></div>
 
 <section id="servicos">
   <div class="wrap">
@@ -159,6 +159,36 @@ document.querySelectorAll('.unid[data-href]').forEach(function(card){
     window.location.href = card.getAttribute('data-href');
   });
 });
+</script>
+<script>
+(function(){
+  var els = document.querySelectorAll('.numero b[data-contar]');
+  if(!els.length) return;
+  var reduzMovimento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function anima(el){
+    var alvo = parseInt(el.getAttribute('data-contar'), 10);
+    var sufixo = el.getAttribute('data-sufixo') || '';
+    if(reduzMovimento){ el.textContent = alvo + sufixo; return; }
+    var duracao = 1400;
+    var inicio = performance.now();
+    function passo(agora){
+      var p = Math.min((agora - inicio) / duracao, 1);
+      var valor = Math.round(alvo * (1 - Math.pow(1 - p, 3)));
+      el.textContent = valor + sufixo;
+      if(p < 1) requestAnimationFrame(passo);
+    }
+    requestAnimationFrame(passo);
+  }
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && !e.target.dataset.animado){
+        e.target.dataset.animado = '1';
+        anima(e.target);
+      }
+    });
+  }, {threshold: 0.4});
+  els.forEach(function(el){ obs.observe(el); });
+})();
 </script>
 
 </main>

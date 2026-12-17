@@ -6,19 +6,23 @@
   },
   "numeros": [
     {
-      "valor": "40+",
+      "contar": 40,
+      "sufixo": "+",
       "label": "anos de tradição"
     },
     {
-      "valor": "11",
+      "contar": 11,
+      "sufixo": "",
       "label": "unidades no RS"
     },
     {
-      "valor": "8",
-      "label": "cidades atendidas"
+      "contar": 80,
+      "sufixo": " mil+",
+      "label": "pacientes atendidos"
     },
     {
-      "valor": "2",
+      "contar": 2,
+      "sufixo": "",
       "label": "países: Brasil e Uruguai"
     }
   ],

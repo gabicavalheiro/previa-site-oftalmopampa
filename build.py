@@ -7,7 +7,7 @@ Le conteudo.json e gera as paginas estaticas (PT + ES) com SEO tecnico
 Para atualizar horario/telefone/convenio/etc: editar conteudo.json e rodar:
     python3 build.py
 """
-import json, os, re, glob, datetime
+import json, os, re, glob, datetime, unicodedata
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "public")
@@ -308,6 +308,55 @@ def campo(valor):
     return valor
 
 
+def slugify_simples(txt):
+    txt = unicodedata.normalize("NFKD", txt).encode("ascii", "ignore").decode("ascii")
+    txt = re.sub(r"[^a-zA-Z0-9]+", "-", txt).strip("-").lower()
+    return txt
+
+
+def lista_convenios(texto):
+    """Quebra a string de convenios em itens, ou retorna None se for texto livre/pendente."""
+    if not texto:
+        return None
+    t = str(texto).strip()
+    if "confirmar" in t.lower() or "—" in t or "-" in t and "sem convênios" in t.lower():
+        return None
+    partes = [p.strip() for p in re.split(r",\s*", t) if p.strip()]
+    if not partes:
+        return None
+    ultimo = partes[-1]
+    for sep in (" e ", " y "):
+        if sep in ultimo:
+            sub = [s.strip() for s in ultimo.split(sep) if s.strip()]
+            partes = partes[:-1] + sub
+            break
+    return partes
+
+
+def convenios_html(texto):
+    """Renderiza convenios como chips quando possivel; senao cai no campo() (pendente/texto livre), sempre dentro de um <span>."""
+    itens = lista_convenios(texto)
+    if not itens:
+        return f'<span>{campo(texto)}</span>'
+    chips = "".join(f'<span class="chip">{item}</span>' for item in itens)
+    return f'<div class="convenios-chips">{chips}</div>'
+
+
+def card_cidade(cidade, lista, rel="", rotulo_link="Ver endereço, horário e WhatsApp →"):
+    """Card unico (mesmo layout) para uma cidade, com 1 ou mais unidades, sempre mostrando o endereco de cada uma."""
+    linhas = ""
+    for u in lista:
+        subtitulo = f'<strong>{u["rotulo"]}</strong>' if len(lista) > 1 else ""
+        linhas += (
+            f'<div class="unidade-mini">'
+            f'<div class="unidade-mini-info">{subtitulo}<p>{u["endereco"]}</p></div>'
+            f'<a class="unidade-mini-link" href="{rel}{u["slug"]}.html">{rotulo_link}</a>'
+            f'</div>'
+        )
+    contagem = f'<span class="contagem">· {len(lista)} unidades</span>' if len(lista) > 1 else ""
+    return f'<div class="card-cidade"><h3>{cidade} {contagem}</h3>{linhas}</div>'
+
+
 def montar_pagina(titulo, descricao, rel, corpo, ativo, idioma, caminho, alt_caminho, jsonld, alt_href_nav):
     html = pagina(titulo, descricao, rel, corpo, ativo, idioma, caminho, alt_caminho, jsonld)
     html = html.replace("{HEADER}", header(rel, ativo, idioma, alt_href_nav))
@@ -537,21 +586,7 @@ def gerar_unidades():
     os.makedirs(out_dir, exist_ok=True)
 
     grupos = agrupar_por_cidade()
-    cards = ""
-    for cidade, lista in grupos:
-        if len(lista) == 1:
-            u = lista[0]
-            cards += (
-                f'<a class="card" href="{u["slug"]}.html"><h3>{cidade}</h3>'
-                f'<p>{u["endereco"]}</p><p style="margin-top:8px;color:var(--azul);font-weight:700">Ver endereço, horário e WhatsApp →</p></a>'
-            )
-        else:
-            sublinks = "".join(f'<li><a href="{x["slug"]}.html">{x["rotulo"]} →</a></li>' for x in lista)
-            cards += (
-                f'<div class="card-multi"><h3>{cidade} '
-                f'<span style="color:var(--texto-suave);font-weight:400;font-size:13px">· {len(lista)} unidades</span></h3>'
-                f'<ul class="sublinks">{sublinks}</ul></div>'
-            )
+    cards = "".join(card_cidade(cidade, lista) for cidade, lista in grupos)
 
     corpo_lista = f'''
 <div class="topo-pagina"><div class="wrap">
@@ -603,13 +638,18 @@ def gerar_unidades():
       <div class="ficha-linha"><b>Horário</b><span>{campo(u["horario"])}</span></div>
       <div class="ficha-linha"><b>Telefone</b><span><a href="{tel}">{u["telefone"]}</a></span></div>
       <div class="ficha-linha"><b>WhatsApp</b><span>{campo(u["whatsapp"])}</span></div>
-      <div class="ficha-linha"><b>Convênios</b><span>{campo(u["convenios"])}</span></div>
+      <div class="ficha-linha ficha-linha-convenios"><b>Convênios</b>{convenios_html(u["convenios"])}</div>
     </div>
     <div class="ficha-bloco">
       <h3>Agendar consulta</h3>
       <p class="sub" style="margin-bottom:18px">Fale direto com a unidade de {u["cidade"]} pelo WhatsApp.</p>
       {botao_wa}
     </div>
+  </div>
+  <div class="ficha-bloco" style="margin-top:20px">
+    <h3>Procedimentos e especialidades realizados</h3>
+    <p class="sub" style="margin-bottom:14px">Esta unidade faz parte da rede Oftalmopampa e realiza os procedimentos abaixo (padrão em todas as unidades):</p>
+    <div class="procedimentos-links">{"".join(f'<a href="../especialidades/index.html#{slugify_simples(cat["titulo"])}">{cat["titulo"]} →</a>' for cat in D["especialidades"])}</div>
   </div>
   {pend_html}
 </div></section>
@@ -684,7 +724,7 @@ def gerar_especialidades():
     os.makedirs(out_dir, exist_ok=True)
 
     colunas = "".join(
-        f'''<div class="especialidade-col">
+        f'''<div class="especialidade-col" id="{slugify_simples(cat["titulo"])}">
       <h3>{cat["titulo"]}</h3>
       <ul>{"".join(f"<li>{item}</li>" for item in cat["itens"])}</ul>
     </div>'''
@@ -886,21 +926,10 @@ def gerar_es_unidades():
 
     unidades_fronteira = [u for u in D["unidades"] if u["fronteira"]]
     grupos = agrupar_por_cidade(unidades_fronteira)
-    cards = ""
-    for cidade, lista in grupos:
-        if len(lista) == 1:
-            u = lista[0]
-            cards += (
-                f'<a class="card" href="{u["slug"]}.html"><h3>{cidade}</h3>'
-                f'<p>{u["endereco"]}</p><p style="margin-top:8px;color:var(--azul);font-weight:700">Ver dirección, horario y WhatsApp →</p></a>'
-            )
-        else:
-            sublinks = "".join(f'<li><a href="{x["slug"]}.html">{x["rotulo"]} →</a></li>' for x in lista)
-            cards += (
-                f'<div class="card-multi"><h3>{cidade} '
-                f'<span style="color:var(--texto-suave);font-weight:400;font-size:13px">· {len(lista)} unidades</span></h3>'
-                f'<ul class="sublinks">{sublinks}</ul></div>'
-            )
+    cards = "".join(
+        card_cidade(cidade, lista, rotulo_link="Ver dirección, horario y WhatsApp →")
+        for cidade, lista in grupos
+    )
 
     corpo_lista = f'''
 <div class="topo-pagina"><div class="wrap">
@@ -946,7 +975,7 @@ def gerar_es_unidades():
       <div class="ficha-linha"><b>Horario</b><span>{campo(horario_es)}</span></div>
       <div class="ficha-linha"><b>Teléfono</b><span><a href="{tel}">{u["telefone"]}</a></span></div>
       <div class="ficha-linha"><b>WhatsApp</b><span>{campo(u["whatsapp"])}</span></div>
-      <div class="ficha-linha"><b>Coberturas</b><span>{campo(convenios_es)}</span></div>
+      <div class="ficha-linha ficha-linha-convenios"><b>Coberturas</b>{convenios_html(convenios_es)}</div>
     </div>
     <div class="ficha-bloco">
       <h3>Agendar consulta</h3>

@@ -227,16 +227,18 @@ footer a:hover{color:#fff}
   .equipe-lista-grade{grid-template-columns:1fr 1fr}
 }
 
-/* pagina de especialidades (mesmo padrao visual da grade de Servicos) */
-.grade-especialidades{align-items:stretch}
-.card-especialidade{cursor:default}
-.card-especialidade:hover{background:#fff}
-.card-especialidade ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:4px}
-.card-especialidade li{font-size:14px;line-height:1.5;color:var(--texto-suave);padding-left:16px;position:relative}
-.card-especialidade li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--azul)}
+/* pagina de especialidades: uma secao cheia por topico, itens em mini-cards */
+.secao-especialidade{margin-top:46px}
+.secao-especialidade:first-child{margin-top:0}
+.secao-especialidade-titulo{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.secao-especialidade-titulo .ico{width:30px;height:30px;color:var(--azul);flex-shrink:0}
+.secao-especialidade-titulo .ico svg{width:100%;height:100%}
+.secao-especialidade-titulo h2{font-size:21px;color:var(--marinho);font-weight:600}
+.itens-especialidade-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.item-especialidade{background:var(--fundo);border:1px solid var(--borda);border-radius:var(--raio);padding:14px 17px;font-size:13.5px;color:var(--marinho);font-weight:500;line-height:1.4}
 
-@media (max-width:900px){
-  .grade-especialidades{grid-template-columns:1fr}
+@media (max-width:600px){
+  .itens-especialidade-grade{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 }
 
 /* card unico e consistente da listagem de unidades (1 ou varias por cidade) */

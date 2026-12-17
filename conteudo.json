@@ -98,6 +98,122 @@
   ],
   "unidades": [
     {
+      "slug": "uruguaiana",
+      "nome": "Uruguaiana",
+      "cidade": "Uruguaiana",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Domingos de Almeida, 2944 — Uruguaiana/RS, CEP 97502-768",
+      "horario": "Seg, 8h às 12h / 13h30 às 19h · Ter a sex, 8h30 às 12h30 / 13h30 às 19h",
+      "telefone": "(55) 3402-6016",
+      "whatsapp": "(55) 99711-7584 (confirmar se ainda é o número atual)",
+      "convenios": "Ipê Saúde, Fusex, Unimed, Angelus, VidaCard e Saúde Essencial",
+      "pendencias": [
+        "Confirmar se o WhatsApp de 2024 ainda é o atual",
+        "Não confundir com outra clínica de nome parecido na cidade"
+      ],
+      "rotulo": "Uruguaiana",
+      "es": {
+        "horario": "Lun, 8h a 12h / 13h30 a 19h · Mar a vie, 8h30 a 12h30 / 13h30 a 19h",
+        "convenios": "Ipê Saúde, Fusex, Unimed, Angelus, VidaCard y Saúde Essencial"
+      }
+    },
+    {
+      "slug": "rio-grande",
+      "nome": "Rio Grande",
+      "cidade": "Rio Grande",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Av. Pres. Vargas, 350, Edif 1 — Junção, Rio Grande/RS, CEP 96202-336",
+      "horario": "Seg a sex, 8h às 18h",
+      "telefone": "(53) 3192-0579",
+      "whatsapp": "A confirmar",
+      "convenios": "Sameisa, Saúde PAS, SEU e Unimed",
+      "pendencias": [
+        "Confirmar se é o mesmo ponto citado pela Santa Casa do Rio Grande (nº 334) ou outro endereço"
+      ],
+      "rotulo": "Rio Grande",
+      "es": {
+        "horario": "Lun a vie, 8h a 18h",
+        "convenios": "Sameisa, Saúde PAS, SEU y Unimed"
+      }
+    },
+    {
+      "slug": "camaqua",
+      "nome": "Camaquã",
+      "cidade": "Camaquã",
+      "matriz": false,
+      "fronteira": false,
+      "endereco": "Rua Cristóvão Gomes de Andrade, 665 — Centro, Camaquã/RS (dentro do Hospital Nossa Senhora Aparecida — confirmar)",
+      "horario": "A confirmar",
+      "telefone": "A confirmar",
+      "whatsapp": "A confirmar",
+      "convenios": "SUS (confirmar)",
+      "pendencias": [
+        "Telefone público encontrado é do hospital, não da unidade — não usar sem confirmação",
+        "Horário e WhatsApp próprios"
+      ],
+      "rotulo": "Camaquã"
+    },
+    {
+      "slug": "lajeado",
+      "nome": "Lajeado",
+      "cidade": "Lajeado",
+      "matriz": false,
+      "fronteira": false,
+      "endereco": "Av. Benjamin Constant, 1010, Sala 606 — Centro, Lajeado/RS, CEP 95900-106 (confirmar; há endereço divergente)",
+      "horario": "A confirmar",
+      "telefone": "(51) 3714-4665 (confirmar)",
+      "whatsapp": "A confirmar",
+      "convenios": "Unimed VTRP (confirmar demais convênios)",
+      "pendencias": [
+        "Endereço diverge entre cadastro de CNPJ e lista da Unimed VTRP (Rua Fialho de Vargas, 190)",
+        "Horário e WhatsApp"
+      ],
+      "rotulo": "Lajeado"
+    },
+    {
+      "slug": "dom-pedrito",
+      "nome": "Dom Pedrito",
+      "cidade": "Dom Pedrito",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Andrade Neves, 1158 — Centro, Dom Pedrito/RS, CEP 96450-000",
+      "horario": "Seg a sex, 8h às 12h / 14h às 18h",
+      "telefone": "(53) 3243-7696",
+      "whatsapp": "A confirmar",
+      "convenios": "Sem convênios cadastrados — atendimento particular (favor entrar em contato)",
+      "pendencias": [
+        "WhatsApp oficial"
+      ],
+      "rotulo": "Dom Pedrito",
+      "es": {
+        "horario": "Lun a vie, 8h a 12h / 14h a 18h",
+        "convenios": "Sin convenios registrados — atención particular (favor contactar)"
+      }
+    },
+    {
+      "slug": "alegrete",
+      "nome": "Alegrete",
+      "cidade": "Alegrete",
+      "matriz": false,
+      "fronteira": true,
+      "endereco": "Rua Barão do Cerro Largo, 1161, Sala 7 — Centro, Alegrete/RS, CEP 97542-081",
+      "horario": "Seg a sex, 8h às 12h30 / 13h30 às 19h",
+      "telefone": "(55) 3422-2371",
+      "whatsapp": "A confirmar",
+      "convenios": "CariSaúde, Cauzzo Mais, Elite Med, Fusex, Ipê Saúde, Unimed, VidaCard e Angelus",
+      "pendencias": [
+        "Complemento do endereço diverge em cadastro (Sala 7 x Sala 01 A)",
+        "WhatsApp oficial"
+      ],
+      "rotulo": "Alegrete",
+      "es": {
+        "horario": "Lun a vie, 8h a 12h30 / 13h30 a 19h",
+        "convenios": "CariSaúde, Cauzzo Mais, Elite Med, Fusex, Ipê Saúde, Unimed, VidaCard y Angelus"
+      }
+    },
+    {
       "slug": "pelotas-particular",
       "nome": "Pelotas — Instituto de Olhos (Particular)",
       "cidade": "Pelotas",
@@ -193,122 +309,6 @@
       "es": {
         "horario": "A confirmar",
         "convenios": "Unimed, Ipê Saúde, Fusex y Cassi"
-      }
-    },
-    {
-      "slug": "alegrete",
-      "nome": "Alegrete",
-      "cidade": "Alegrete",
-      "matriz": false,
-      "fronteira": true,
-      "endereco": "Rua Barão do Cerro Largo, 1161, Sala 7 — Centro, Alegrete/RS, CEP 97542-081",
-      "horario": "Seg a sex, 8h às 12h30 / 13h30 às 19h",
-      "telefone": "(55) 3422-2371",
-      "whatsapp": "A confirmar",
-      "convenios": "CariSaúde, Cauzzo Mais, Elite Med, Fusex, Ipê Saúde, Unimed, VidaCard e Angelus",
-      "pendencias": [
-        "Complemento do endereço diverge em cadastro (Sala 7 x Sala 01 A)",
-        "WhatsApp oficial"
-      ],
-      "rotulo": "Alegrete",
-      "es": {
-        "horario": "Lun a vie, 8h a 12h30 / 13h30 a 19h",
-        "convenios": "CariSaúde, Cauzzo Mais, Elite Med, Fusex, Ipê Saúde, Unimed, VidaCard y Angelus"
-      }
-    },
-    {
-      "slug": "uruguaiana",
-      "nome": "Uruguaiana",
-      "cidade": "Uruguaiana",
-      "matriz": false,
-      "fronteira": true,
-      "endereco": "Rua Domingos de Almeida, 2944 — Uruguaiana/RS, CEP 97502-768",
-      "horario": "Seg, 8h às 12h / 13h30 às 19h · Ter a sex, 8h30 às 12h30 / 13h30 às 19h",
-      "telefone": "(55) 3402-6016",
-      "whatsapp": "(55) 99711-7584 (confirmar se ainda é o número atual)",
-      "convenios": "Ipê Saúde, Fusex, Unimed, Angelus, VidaCard e Saúde Essencial",
-      "pendencias": [
-        "Confirmar se o WhatsApp de 2024 ainda é o atual",
-        "Não confundir com outra clínica de nome parecido na cidade"
-      ],
-      "rotulo": "Uruguaiana",
-      "es": {
-        "horario": "Lun, 8h a 12h / 13h30 a 19h · Mar a vie, 8h30 a 12h30 / 13h30 a 19h",
-        "convenios": "Ipê Saúde, Fusex, Unimed, Angelus, VidaCard y Saúde Essencial"
-      }
-    },
-    {
-      "slug": "rio-grande",
-      "nome": "Rio Grande",
-      "cidade": "Rio Grande",
-      "matriz": false,
-      "fronteira": true,
-      "endereco": "Av. Pres. Vargas, 350, Edif 1 — Junção, Rio Grande/RS, CEP 96202-336",
-      "horario": "Seg a sex, 8h às 18h",
-      "telefone": "(53) 3192-0579",
-      "whatsapp": "A confirmar",
-      "convenios": "Sameisa, Saúde PAS, SEU e Unimed",
-      "pendencias": [
-        "Confirmar se é o mesmo ponto citado pela Santa Casa do Rio Grande (nº 334) ou outro endereço"
-      ],
-      "rotulo": "Rio Grande",
-      "es": {
-        "horario": "Lun a vie, 8h a 18h",
-        "convenios": "Sameisa, Saúde PAS, SEU y Unimed"
-      }
-    },
-    {
-      "slug": "camaqua",
-      "nome": "Camaquã",
-      "cidade": "Camaquã",
-      "matriz": false,
-      "fronteira": false,
-      "endereco": "Rua Cristóvão Gomes de Andrade, 665 — Centro, Camaquã/RS (dentro do Hospital Nossa Senhora Aparecida — confirmar)",
-      "horario": "A confirmar",
-      "telefone": "A confirmar",
-      "whatsapp": "A confirmar",
-      "convenios": "SUS (confirmar)",
-      "pendencias": [
-        "Telefone público encontrado é do hospital, não da unidade — não usar sem confirmação",
-        "Horário e WhatsApp próprios"
-      ],
-      "rotulo": "Camaquã"
-    },
-    {
-      "slug": "lajeado",
-      "nome": "Lajeado",
-      "cidade": "Lajeado",
-      "matriz": false,
-      "fronteira": false,
-      "endereco": "Av. Benjamin Constant, 1010, Sala 606 — Centro, Lajeado/RS, CEP 95900-106 (confirmar; há endereço divergente)",
-      "horario": "A confirmar",
-      "telefone": "(51) 3714-4665 (confirmar)",
-      "whatsapp": "A confirmar",
-      "convenios": "Unimed VTRP (confirmar demais convênios)",
-      "pendencias": [
-        "Endereço diverge entre cadastro de CNPJ e lista da Unimed VTRP (Rua Fialho de Vargas, 190)",
-        "Horário e WhatsApp"
-      ],
-      "rotulo": "Lajeado"
-    },
-    {
-      "slug": "dom-pedrito",
-      "nome": "Dom Pedrito",
-      "cidade": "Dom Pedrito",
-      "matriz": false,
-      "fronteira": true,
-      "endereco": "Rua Andrade Neves, 1158 — Centro, Dom Pedrito/RS, CEP 96450-000",
-      "horario": "Seg a sex, 8h às 12h / 14h às 18h",
-      "telefone": "(53) 3243-7696",
-      "whatsapp": "A confirmar",
-      "convenios": "Sem convênios cadastrados — atendimento particular (favor entrar em contato)",
-      "pendencias": [
-        "WhatsApp oficial"
-      ],
-      "rotulo": "Dom Pedrito",
-      "es": {
-        "horario": "Lun a vie, 8h a 12h / 14h a 18h",
-        "convenios": "Sin convenios registrados — atención particular (favor contactar)"
       }
     }
   ],

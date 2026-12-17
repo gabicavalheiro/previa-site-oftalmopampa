@@ -724,11 +724,10 @@ def gerar_especialidades():
     os.makedirs(out_dir, exist_ok=True)
 
     icones_por_categoria = ["olho", "exame", "catarata"]
-    cards = "".join(
-        f'''<div class="card card-especialidade" id="{slugify_simples(cat["titulo"])}">
-      <div class="ico">{ICONES[icones_por_categoria[i % len(icones_por_categoria)]]}</div>
-      <h3>{cat["titulo"]}</h3>
-      <ul>{"".join(f"<li>{item}</li>" for item in cat["itens"])}</ul>
+    secoes = "".join(
+        f'''<div class="secao-especialidade" id="{slugify_simples(cat["titulo"])}">
+      <div class="secao-especialidade-titulo"><div class="ico">{ICONES[icones_por_categoria[i % len(icones_por_categoria)]]}</div><h2>{cat["titulo"]}</h2></div>
+      <div class="itens-especialidade-grade">{"".join(f'<div class="item-especialidade">{item}</div>' for item in cat["itens"])}</div>
     </div>'''
         for i, cat in enumerate(D["especialidades"])
     )
@@ -739,7 +738,7 @@ def gerar_especialidades():
   <p>Tudo o que tratamos, examinamos e operamos — organizado por área, para você encontrar rápido o que precisa.</p>
 </div></div>
 <section><div class="wrap">
-  <div class="grade grade-especialidades">{cards}</div>
+  {secoes}
   <p class="sub" style="margin-top:40px">Não sabe por onde começar? <a href="../unidades/index.html" style="color:var(--azul);font-weight:700">Encontre a unidade mais perto de você</a> e agende uma consulta.</p>
 </div></section>
 '''

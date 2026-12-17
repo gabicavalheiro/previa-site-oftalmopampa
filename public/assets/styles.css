@@ -239,18 +239,16 @@ footer a:hover{color:#fff}
 }
 
 /* card unico e consistente da listagem de unidades (1 ou varias por cidade) */
-.card-cidade{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:26px 28px}
+.card-cidade{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:26px 28px;display:flex;flex-direction:column}
 .card-cidade h3{font-size:17.5px;color:var(--marinho);font-weight:600;margin-bottom:4px}
 .card-cidade .contagem{color:var(--texto-suave);font-weight:400;font-size:13px}
-.unidade-mini{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;padding:14px 0;border-top:1px solid var(--borda)}
-.unidade-mini:first-of-type{border-top:none;padding-top:10px}
-.unidade-mini-info strong{display:block;font-size:13.5px;color:var(--marinho);font-weight:600;margin-bottom:3px}
-.unidade-mini-info p{font-size:14px;line-height:1.5;color:var(--texto-suave);max-width:360px}
-.unidade-mini-link{flex-shrink:0;color:var(--azul);font-weight:700;font-size:13.5px;text-decoration:none;white-space:nowrap}
+.unidade-mini{padding:16px 0 0;margin-top:16px;border-top:1px solid var(--borda)}
+.unidade-mini:first-of-type{border-top:none;padding-top:6px;margin-top:6px}
+.unidade-mini-info strong{display:block;font-size:13.5px;color:var(--marinho);font-weight:600;margin-bottom:4px}
+.unidade-mini-info p{font-size:14px;line-height:1.55;color:var(--texto-suave)}
+.unidade-mini-link{display:inline-block;margin-top:9px;color:var(--azul);font-weight:700;font-size:13.5px;text-decoration:none}
 .unidade-mini-link:hover{text-decoration:underline}
-@media (max-width:600px){
-  .unidade-mini{flex-direction:column;align-items:flex-start;gap:6px}
-}
+
 
 /* convenios em chips, mais legivel que texto corrido */
 .ficha-linha-convenios{align-items:flex-start}
